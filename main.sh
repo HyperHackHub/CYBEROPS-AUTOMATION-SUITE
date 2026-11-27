@@ -21,3 +21,5 @@ echo -e "${YELLOW} CYBEROPS AUTOMATION SUITE V0.1(beta) ${NC}"
 
 echo ""
 echo "======================================================"
+
+echo " NEWLY ADDED "
